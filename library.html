@@ -323,7 +323,13 @@
 .library-intro{padding:34px 0 12px}.library-intro h2{font-family:var(--serif);font-size:clamp(34px,4vw,48px);font-weight:600;color:#29442e;margin:0 0 8px}.library-intro p{max-width:720px;color:#647064;font-size:14px}
 .library-page .plant-guide{padding-top:30px}.library-page .materials-showcase{padding-top:40px}.library-page .full-article{scroll-margin-top:110px}
 @media(max-width:650px){.library-page-hero{padding:34px 0}.library-page-hero .library-hero-panel{min-height:430px;background-position:62% center}.library-page-hero .library-hero-copy{padding:34px 25px;align-self:flex-start}}
-</style></head><body class="library-page">
+</style><!-- Yandex.Metrika -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r)return;}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a);})(window,document,"script","https://mc.yandex.ru/metrika/tag.js?id=114478568","ym");
+ym(114478568,"init",{ssr:true,webvisor:true,clickmap:true,trackLinks:true,accurateTrackBounce:true});
+</script>
+</head><body class="library-page">
+<noscript><div><img src="https://mc.yandex.ru/watch/114478568" style="position:absolute;left:-9999px" alt=""></div></noscript>
 <header>
   <div class="wrap nav">
     <a class="brand" href="index.html#home" aria-label="Алтайский уезд — главная">
@@ -742,4 +748,13 @@
     </div>
     <div class="copyright">© <span id="year"></span> Алтайский уезд. Все права защищены.</div>
   </div>
-</footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+</footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script><script>
+document.addEventListener("click",function(event){
+ const link=event.target.closest("a[href]");
+ if(!link||typeof window.ym!=="function")return;
+ let host;try{host=new URL(link.href,location.href).hostname.toLowerCase()}catch(e){return}
+ const marketplace=host==="ozon.ru"||host.endsWith(".ozon.ru")?"ozon":host==="wildberries.ru"||host.endsWith(".wildberries.ru")?"wildberries":null;
+ if(marketplace)window.ym(114478568,"reachGoal","marketplace_click",{marketplace:marketplace,url:link.href});
+});
+</script>
+</body></html>
