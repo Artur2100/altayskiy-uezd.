@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Алтайский уезд — растительные продукты и травяные сборы. Каталог продукции, информация о растениях, фасовках и покупке на Ozon и Wildberries.">
+  <meta name="description" content="«Алтайский уезд» — растительные продукты, сушёные травы, семена и травяные сборы. Изучите ассортимент, узнайте о растительном сырье и перейдите к покупке на Ozon и Wildberries.">
   <meta name="theme-color" content="#f7f8f3">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://altayskiy-uezd.ru/">
@@ -27,7 +27,7 @@
   </script>
   <noscript><div><img src="https://mc.yandex.ru/watch/114478568" style="position:absolute; left:-9999px;" alt=""></div></noscript>
   <!-- /Yandex.Metrika counter -->
-  <title>Алтайский уезд — растительные продукты и травяные сборы с Алтая</title>
+  <title>Алтайский уезд — купить растительные продукты и травяные сборы с Алтая</title>
   <link rel="preload" as="image" href="/hero-altai.jpg" fetchpriority="high">
   <style>
     :root{--ink:#243d32;--muted:#6f7e75;--green:#587b53;--green-dark:#3f6341;--pale:#edf2e7;--line:#e4e9e1;--paper:#fff;--cream:#f7f8f3;--brown:#553326}
@@ -456,8 +456,8 @@
     <div class="wrap hero-grid">
       <div>
         <span class="eyebrow"><span class="hero-eyebrow-mark" aria-hidden="true">✦</span> АЛТАЙ · ПРИРОДА · ТРАДИЦИИ</span>
-        <h1>Вдохновение<br><em>в каждом</em> уголке Алтая.</h1>
-        <p class="lead">Растительная продукция и травяные сборы. Знакомьтесь с ассортиментом «Алтайского уезда», изучайте материалы о растениях и выбирайте удобный способ покупки.</p>
+        <h1>Растительные продукты<br><em>и травяные сборы</em><br>с Алтая.</h1>
+        <p class="lead">Растительные продукты, сушёные травы, семена и травяные сборы. Знакомьтесь с ассортиментом «Алтайского уезда», изучайте особенности сырья и выбирайте удобный способ покупки.</p>
         <div class="actions">
           <a class="btn btn-primary" href="#catalog">Открыть каталог <span aria-hidden="true">↗</span></a>
           <a class="btn btn-outline" href="#about">История бренда <span aria-hidden="true">→</span></a>
@@ -505,7 +505,7 @@
     <div class="wrap">
       <div class="section-head">
         <div><h2>Наш ассортимент</h2><p class="sub">Выберите продукт и перейдите на Ozon или Wildberries.</p></div>
-        <span class="smallprint">5 продуктов в подборке</span>
+        <span class="smallprint">6 продуктов в подборке</span>
       </div>
       <div class="products" id="product-list" aria-live="polite"><p class="smallprint">Загружаем каталог…</p></div>
       </div>
@@ -535,7 +535,7 @@
       <div class="library-home-copy">
         <span class="library-home-kicker">✧ Библиотека знаний</span>
         <h2>Полезные материалы<br>о растениях и природе</h2>
-        <p>Подробные статьи, традиционные знания, практические советы и интересные записи о силе природы Алтая.</p>
+        <p>Подробные статьи о крапиве, чаге, расторопше, пижме, коре осины, составе смесей и правилах хранения растительного сырья.</p>
         <a class="btn" href="library.html">Перейти в библиотеку <span aria-hidden="true">→</span></a>
       </div>
     </div>
@@ -602,7 +602,7 @@
     const list=document.getElementById('product-list');
     if(!list)return;
     if(!Array.isArray(items)||!items.length){list.innerHTML='<p class="smallprint">Каталог временно недоступен. Попробуйте обновить страницу.</p>';return;}
-    const homepageOrder=['troychatka','nettle','tansy','chamomile','aspen'];
+    const homepageOrder=['troychatka','nettle','tansy','aspen','chaga','milk-thistle'];
     const homepageItems=homepageOrder.map(id=>items.find(product=>product.id===id)).filter(Boolean);
     list.innerHTML=homepageItems.map(product=>{
       const id=escapeHTML(product.id);
