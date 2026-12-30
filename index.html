@@ -610,12 +610,12 @@
       const category=escapeHTML(product.category);
       const description=escapeHTML(product.description);
       const images=(Array.isArray(product.images)?product.images:[]).map(safeAsset).filter(Boolean);
-      const first=images[0]||'';
+      const first=images[0]||'';const detailSlug=({nettle:'krapiva',troychatka:'troychatka',tansy:'pizhma',aspen:'kora-osiny',chaga:'chaga','milk-thistle':'rastoropsha'})[product.id]||'';
       const gallery=first?'<div class="product-gallery" data-gallery><div class="gallery-main"><img src="'+first+'" alt="'+name+' — фотография товара" data-gallery-main decoding="async" loading="lazy"></div><div class="gallery-thumbs" aria-label="Фотографии: '+name+'">'+images.map((src,index)=>'<button class="gallery-thumb '+(index===0?'is-active':'')+'" type="button" data-image="'+src+'" data-alt="'+name+' — фотография '+(index+1)+'" aria-label="'+name+' — фотография '+(index+1)+'"><img src="'+src+'" alt="" decoding="async" loading="lazy"></button>').join('')+'</div></div>':'';
       const ozon=safeMarketplaceURL(product.ozon);
       const wb=safeMarketplaceURL(product.wildberries);
       const links=(ozon?'<a class="btn btn-primary" data-marketplace="ozon" data-product-id="'+id+'" href="'+ozon+'" target="_blank" rel="noopener">Посмотреть на Ozon ↗</a>':'')+(wb?'<a class="btn wb-product" data-marketplace="wildberries" data-product-id="'+id+'" href="'+wb+'" target="_blank" rel="noopener">Посмотреть на Wildberries ↗</a>':'');
-      return '<article class="product product-with-gallery" id="product-'+id+'">'+gallery+'<div class="product-top"><div><h3>'+name+'</h3><span class="smallprint">'+category+'</span></div></div><p>'+description+'</p><div class="product-market-links">'+links+'</div></article>';
+      return '<article class="product product-with-gallery" id="product-'+id+'">'+gallery+'<div class="product-top"><div><h3><a href="products/'+detailSlug+'.html">'+name+'</a></h3><span class="smallprint">'+category+'</span></div></div><p>'+description+'</p><div class="product-market-links">'+links+'</div></article>';
     }).join('')+'<div class="catalog-more-card"><span class="catalog-more-kicker">Полный ассортимент</span><h3>Все продукты в одном месте</h3><p>Ищите нужное растение, сравнивайте фасовки и переходите к покупке на маркетплейсе.</p><a class="btn btn-primary" href="shop.html">Перейти в магазин <span aria-hidden="true">↗</span></a></div>';
     initProductGalleries();
   };
