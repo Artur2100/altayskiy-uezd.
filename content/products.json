@@ -4,7 +4,7 @@
       "id": "nettle",
       "name": "Крапива",
       "category": "Растительное сырьё",
-      "description": "Информация о продукте, составе и особенностях хранения.",
+      "description": "Сушёные листья крапивы: описание сырья и фасовки 50 и 100 г. Покупка на Ozon и Wildberries.",
       "ozon": "https://ozon.ru/t/hi4CmtY",
       "wildberries": "https://www.wildberries.ru/catalog/1902946232/detail.aspx?size=3314970274",
       "images": [
@@ -23,7 +23,7 @@
       "id": "troychatka",
       "name": "Тройчатка",
       "category": "Растительный сбор",
-      "description": "Состав и подробная информация о продукте — в карточке товара.",
+      "description": "Растительная смесь из пижмы, гвоздики и полыни. Сверяйте состав и фасовки 50 и 100 г в карточке товара.",
       "ozon": "https://ozon.ru/t/EIrjkJM",
       "wildberries": "https://www.wildberries.ru/catalog/1899518734/detail.aspx?size=3309487152",
       "images": [
@@ -44,7 +44,7 @@
       "id": "aspen",
       "name": "Кора осины молотая",
       "category": "Растительное сырьё",
-      "description": "Информация о продукте, составе и особенностях хранения.",
+      "description": "Молотая кора осины, фасовка 100 г. Фотографии и ссылки на Ozon и Wildberries.",
       "ozon": "https://ozon.ru/t/D4Zgx9P",
       "wildberries": "https://www.wildberries.ru/catalog/1908571731/detail.aspx?size=3324357033",
       "images": [
@@ -63,7 +63,7 @@
       "id": "tansy",
       "name": "Пижма",
       "category": "Растительное сырьё",
-      "description": "Информация о продукте и рекомендации по хранению.",
+      "description": "Сушёная пижма, фасовка 100 г. Описание растения, предупреждение о безопасности и ссылки на маркетплейсы.",
       "ozon": "https://ozon.ru/t/hi4CKJ6",
       "wildberries": "https://www.wildberries.ru/catalog/1908340371/detail.aspx?size=3323916417",
       "images": [
@@ -80,7 +80,7 @@
       "id": "chaga",
       "name": "Чага берёзовая",
       "category": "Растительное сырьё",
-      "description": "Знакомьтесь с информацией о продукте на Ozon.",
+      "description": "Берёзовая чага, фасовки 100 и 500 г. Фотографии, описание сырья и ссылки на Ozon и Wildberries.",
       "ozon": "https://ozon.ru/t/7GnkLVI",
       "wildberries": "https://www.wildberries.ru/catalog/1908887586/detail.aspx?size=3324922241",
       "images": [
@@ -99,7 +99,7 @@
       "id": "milk-thistle",
       "name": "Расторопша",
       "category": "Семена",
-      "description": "Подробности о продукте, упаковке и составе — в карточке товара.",
+      "description": "Семена расторопши, фасовка 500 г. Информация о цельном сырье и ссылка на Ozon.",
       "ozon": "https://ozon.ru/t/Crm8JIS",
       "wildberries": "",
       "images": [
@@ -168,25 +168,6 @@
         "assets/IMG_9275.jpg",
         "assets/IMG_9276.jpg",
         "assets/IMG_9277.jpg"
-      ],
-      "weights": [
-        100
-      ]
-    },
-    {
-      "id": "chamomile",
-      "name": "Ромашка",
-      "category": "Растительное сырьё",
-      "description": "Информация о продукте, составе и особенностях хранения.",
-      "ozon": "https://ozon.ru/t/2O5AhxW",
-      "wildberries": "https://www.wildberries.ru/catalog/2408315431/detail.aspx?size=4283213628",
-      "images": [
-        "assets/IMG_9386.jpg",
-        "assets/IMG_9387.jpg",
-        "assets/IMG_9388.jpg",
-        "assets/IMG_9389.jpg",
-        "assets/IMG_9390.jpg",
-        "assets/IMG_9391.jpg"
       ],
       "weights": [
         100
